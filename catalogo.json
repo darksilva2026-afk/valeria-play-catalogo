@@ -1,5 +1,5 @@
 {
-  "versao": 7,
+  "versao": 8,
   "atualizado": "2026-12-21",
   "canais": [
     {
@@ -21,21 +21,21 @@
       "endereco": "https://portalpadrao.ufma.br/tvufma",
       "categoria": "Canais Públicos",
       "logo": "",
-      "tipo": "TV"
+      "tipo": "WEB"
     },
     {
       "nome": "TV Senado",
       "endereco": "https://www12.senado.leg.br/tv",
       "categoria": "Canais Públicos",
       "logo": "",
-      "tipo": "TV"
+      "tipo": "WEB"
     },
     {
       "nome": "TV Assembleia Maranhão",
       "endereco": "https://www.al.ma.leg.br/",
       "categoria": "Canais Públicos",
       "logo": "",
-      "tipo": "TV"
+      "tipo": "WEB"
     },
     {
       "nome": "Canal Gov",
@@ -69,6 +69,48 @@
       "nome": "Record News",
       "endereco": "https://www.youtube.com/@recordnews/live",
       "categoria": "Notícias",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "Band",
+      "endereco": "https://www.band.com.br/ao-vivo",
+      "categoria": "TV Aberta",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "GE TV",
+      "endereco": "https://www.youtube.com/@getv/live",
+      "categoria": "Esportes",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "TV Gazeta",
+      "endereco": "https://tvgazeta.com.br/aovivo/",
+      "categoria": "TV Aberta",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "Rede Minas",
+      "endereco": "https://redeminas.tv/aovivo/",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "TV Paraná Turismo",
+      "endereco": "https://www.comunicacao.pr.gov.br/tv-ao-vivo",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "TVE Bahia",
+      "endereco": "https://www.youtube.com/@tvebahia/live",
+      "categoria": "Canais Públicos",
       "logo": "",
       "tipo": "WEB"
     }
