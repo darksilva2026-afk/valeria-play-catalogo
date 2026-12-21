@@ -1,7 +1,15 @@
 {
-  "versao": 1,
-  "atualizado": "2026-12-19",
-  "canais": [],
+  "versao": 2,
+  "atualizado": "2026-12-21",
+  "canais": [
+    {
+      "nome": "TV Brasil",
+      "endereco": "https://tvbrasil.ebc.com.br/webtv/",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    }
+  ],
   "filmes": [],
   "series": []
 }
