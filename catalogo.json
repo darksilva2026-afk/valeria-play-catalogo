@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "atualizado": "2026-12-21",
   "canais": [
     {
@@ -8,38 +8,36 @@
       "categoria": "Canais Públicos",
       "logo": "",
       "tipo": "TV"
+    },
+    {
+      "nome": "TV Câmara",
+      "endereco": "https://www.camara.leg.br/tv/aovivo/embed",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    },
+    {
+      "nome": "TV UFMA",
+      "endereco": "https://portalpadrao.ufma.br/tvufma",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    },
+    {
+      "nome": "TV Senado",
+      "endereco": "https://www12.senado.leg.br/tv",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    },
+    {
+      "nome": "TV Assembleia Maranhão",
+      "endereco": "https://www.al.ma.leg.br/",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
     }
   ],
   "filmes": [],
   "series": []
 }
-{
-  "nome": "TV Câmara",
-  "endereco": "https://www.camara.leg.br/tv/aovivo/embed",
-  "categoria": "Canais Públicos",
-  "logo": "",
-  "tipo": "TV"
-}
-[
-  {
-    "nome": "TV UFMA",
-    "endereco": "https://portalpadrao.ufma.br/tvufma",
-    "categoria": "Canais Públicos",
-    "logo": "",
-    "tipo": "TV"
-  },
-  {
-    "nome": "TV Senado",
-    "endereco": "https://www12.senado.leg.br/tv",
-    "categoria": "Canais Públicos",
-    "logo": "",
-    "tipo": "TV"
-  },
-  {
-    "nome": "TV Assembleia Maranhão",
-    "endereco": "https://www.al.ma.leg.br/",
-    "categoria": "Canais Públicos",
-    "logo": "",
-    "tipo": "TV"
-  }
-]
