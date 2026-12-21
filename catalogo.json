@@ -1,5 +1,5 @@
 {
-  "versao": 4,
+  "versao": 5,
   "atualizado": "2026-12-21",
   "canais": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "nome": "TV Câmara",
-      "endereco": "https://www.camara.leg.br/tv/aovivo/embed",
+      "endereco": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
       "categoria": "Canais Públicos",
       "logo": "",
       "tipo": "TV"
@@ -33,6 +33,20 @@
     {
       "nome": "TV Assembleia Maranhão",
       "endereco": "https://www.al.ma.leg.br/",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    },
+    {
+      "nome": "Canal Gov",
+      "endereco": "https://canalgov-stream.ebc.com.br/index.m3u8",
+      "categoria": "Canais Públicos",
+      "logo": "",
+      "tipo": "TV"
+    },
+    {
+      "nome": "TV Cultura",
+      "endereco": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
       "categoria": "Canais Públicos",
       "logo": "",
       "tipo": "TV"
