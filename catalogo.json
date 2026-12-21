@@ -1,5 +1,5 @@
 {
-  "versao": 6,
+  "versao": 7,
   "atualizado": "2026-12-21",
   "canais": [
     {
@@ -60,8 +60,15 @@
     },
     {
       "nome": "SBT - VTV",
-      "endereco": "https://www.vtvnews.com.br/vtv-play/sbt-vivo",
+      "endereco": "https://aws.vtvnews.com.br/vtv-play/sbt-vivo/",
       "categoria": "TV Aberta",
+      "logo": "",
+      "tipo": "WEB"
+    },
+    {
+      "nome": "Record News",
+      "endereco": "https://www.youtube.com/@recordnews/live",
+      "categoria": "Notícias",
       "logo": "",
       "tipo": "WEB"
     }
